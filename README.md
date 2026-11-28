@@ -11,7 +11,7 @@
 [![Status](https://img.shields.io/badge/status-actively%20learning-brightgreen?style=for-the-badge&logo=github)](https://github.com)
 [![Course](https://img.shields.io/badge/B.Tech%20CSE-Sem%201-blue?style=for-the-badge&logo=academia)](https://github.com)
 [![Focus](https://img.shields.io/badge/current-AI%20SaaS-orange?style=for-the-badge&logo=openai)](https://github.com)
-[![Streak](https://img.shields.io/badge/days%20logged-22%2B-red?style=for-the-badge&logo=fire)](https://github.com)
+[![Streak](https://img.shields.io/badge/days%20logged-23%2B-red?style=for-the-badge&logo=fire)](https://github.com)
 
 </div>
 
@@ -129,6 +129,14 @@ graph LR
 
 ---
 
+### 🍂 November 2026
+
+| Date | Tag | What I Did |
+|------|-----|------------|
+| **Nov 28** | 🥤 Reflection | Cracked open a Monster, let the caffeine kick in, and sat with this quote that hit harder than expected: *"Someone can go from knowing your deepest secrets to not even knowing how your day went."* Funny how life does that — people who once knew everything about you quietly become strangers. No argument, no falling out, just drift. Distance does what nothing else could. Sat with that thought for a while. Some connections are seasonal, and that's okay. What matters is the ones still in the room. |
+
+---
+
 ## 🐛 Errors I Fought — Debug Log
 
 > *The best developers aren't the ones who write perfect code — they're the ones who debug fearlessly.*
@@ -211,7 +219,7 @@ pie title CSE Sem 1 — Progress
 
 | 📆 Days Logged | 🐛 Bugs Squashed | 💡 Concepts Learned | 🚀 Projects Shipped | ☕ Coffee |
 |:-:|:-:|:-:|:-:|:-:|
-| **22+** | **Lost count** | **Growing daily** | **3+** | **Immeasurable** |
+| **23+** | **Lost count** | **Growing daily** | **3+** | **Immeasurable** |
 
 </div>
 
