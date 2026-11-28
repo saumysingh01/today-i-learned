@@ -49,7 +49,7 @@ I log what I actually did each day: what I built, what broke, what I figured out
 
 | Date | What I Did |
 |------|------------|
-| Nov 28 | Was drinking a Monster and came across this quote: *"Someone can go from knowing your deepest secrets to not even knowing how your day went."* Sat with it for a while. People drift — no fight, no reason, just distance. Some connections are seasonal. That's okay. |
+| Nov 28 | Was drinking a Monster and came across this quote: *"Someone can go from knowing your deepest secrets to not even knowing how your day went."* |
 
 ---
 
